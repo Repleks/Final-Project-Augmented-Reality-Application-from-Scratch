@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<camera_matrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    586.18225594112846 0. 365.46041520525637 0. 575.24424620645777
+    238.2365483267597 0. 0. 1.</data></camera_matrix>
+<distortion_coefficients type_id="opencv-matrix">
+  <rows>5</rows>
+  <cols>1</cols>
+  <dt>d</dt>
+  <data>
+    0.15332972017430851 -0.34986374678046106 0.0052193543216410088
+    0.033905688950486366 1.105428297371694</data></distortion_coefficients>
+<rms>1.1742804628077861</rms>
+</opencv_storage>
